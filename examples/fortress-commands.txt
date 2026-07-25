@@ -1,0 +1,4 @@
+# Generate a 16x16-chunk square around the selected fortress in the Nether.
+execute in minecraft:the_nether run forceload add 9632 -13712 9887 -13457
+save-all flush
+stop

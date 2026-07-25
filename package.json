@@ -1,0 +1,13 @@
+{
+  "name": "minecraft-fortress-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "analyze": "node scripts/analyze-crossings.mjs"
+  },
+  "dependencies": {
+    "prismarine-nbt": "^2.7.0",
+    "prismarine-provider-anvil": "^2.13.0"
+  }
+}

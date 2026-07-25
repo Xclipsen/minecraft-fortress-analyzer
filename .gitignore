@@ -1,0 +1,8 @@
+node_modules/
+build/
+worlds/
+*.jar
+*.log
+*.mca
+/eula.txt
+/server.properties
