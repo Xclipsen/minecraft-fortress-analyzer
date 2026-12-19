@@ -6,3 +6,7 @@ worlds/
 *.mca
 /eula.txt
 /server.properties
+
+# Env files (secrets)
+.env
+.env.*
